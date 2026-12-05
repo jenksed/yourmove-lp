@@ -83,3 +83,10 @@ Nothing waived; no chart exists to record waivers in.
 ## Artifacts
 - artifacts/nav-footer/comparison.html with before/after footer element frames, header and menu figures, scores, and ledger.
 - artifacts/nav-footer/before/* (baseline renders incl. header, announcement, menu-open, per-page headers) and after-* captures.
+
+## Addendum — final styling and polish layered on top
+The earlier Superlist-grade polish layer (public/super-polish.css, public/super-polish.js, generator wiring) was restored from the working stash and reconciled with this treatment rather than applied blindly:
+- Removed from the polish layer: sticky header positioning, the pill header CTA, and footer padding/heading overrides, so this treatment's shared-chrome decisions stand. Removed one new hover-scale instance (CTA hover lift) so the detector count stays at 14 with zero newly introduced.
+- Kept from the polish layer: page-body typography, hero ambience, demo/product-frame elevation, section rhythm, card/accordion/console treatments, one-pass reveals, and focus safety.
+- Fixed a malformed homepage script tag the original wiring patch left behind (`analytics.js` tag unclosed, which silently broke both analytics and the polish script on the homepage only). No other page was affected. Verified the script loads and reveals trigger on scroll with no console errors.
+- Re-verified: build, check:blog, brace balance, JS syntax, computed styles (header relative, rectangular CTA, 88px footer rhythm, polish hero glows), and element screenshots.

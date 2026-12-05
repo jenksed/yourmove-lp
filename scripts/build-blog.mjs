@@ -59,9 +59,9 @@ const pageHead = ({title, description, canonical, ogType='website', image='', pu
   '<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&display=swap" rel="stylesheet">' +
   '<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/campaign.css">' +
   '<link rel="stylesheet" href="/focused.css"><link rel="stylesheet" href="/brand-refresh.css">' +
-  '<link rel="stylesheet" href="/blog.css"><link rel="stylesheet" href="/release-banner.css"><link rel="stylesheet" href="/site-layout.css">' +
+  '<link rel="stylesheet" href="/blog.css"><link rel="stylesheet" href="/release-banner.css"><link rel="stylesheet" href="/site-layout.css"><link rel="stylesheet" href="/super-polish.css">' +
   '<script defer src="/release-config.js"></script><script defer src="/release-banner.js"></script>' +
-  '<script defer src="/app.js"></script><script defer src="/blog.js"></script>' +
+  '<script defer src="/app.js"></script><script defer src="/blog.js"></script><script defer src="/super-polish.js"></script>' +
   '<script defer src="/analytics-config.js"></script><script defer src="/analytics.js"></script>' +
   (schema ? '<script type="application/ld+json">' + jsonLd(schema) + '</script>' : '') +
   '</head><body data-page="blog">' +
