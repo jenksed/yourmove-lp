@@ -12,40 +12,41 @@
 <section class="home-hero" aria-labelledby="hero-title">
   <div class="shell home-hero__layout">
     <div class="home-hero__content">
-      <h1 id="hero-title">Stop<br>starting over.</h1>
-      <p>Keep your job opportunities organized, choose the right résumé for each role, and reuse answers you’ve already written. YourMove v0.2.0 brings more of that preparation together in one desktop workspace without losing the work from the last application.</p>
-      <ul class="home-hero__points">
-        <li><strong>Opportunities</strong><span>Saved postings and the history you record.</span></li>
-        <li><strong>Résumé versions</strong><span>The right document, chosen for each job.</span></li>
-        <li><strong>Useful answers</strong><span>Previous writing, reused and adapted by you.</span></li>
-      </ul>
-      <p class="home-hero__authority">You review. You submit.</p>
-      <div class="home-actions">
-        <a class="home-button" data-analytics-cta="get_started" data-analytics-placement="hero" href="/get-started/">Download v0.2.0 for Mac</a>
-        <a class="home-text-link" data-analytics-cta="see_how_it_works" data-analytics-placement="hero" href="#experience">Try the example <span aria-hidden="true">↓</span></a>
+      <h1 id="hero-title">Stop starting<br>over.</h1>
+      <div class="home-hero__pitch">
+        <p>Keep your opportunities, résumés and useful answers together. Bring the work you’ve already done to your next job application.</p>
+        <div class="home-actions">
+          <a class="home-button" data-analytics-cta="get_started" data-analytics-placement="hero" href="/get-started/">Download for Mac</a>
+          <a class="home-text-link" data-analytics-cta="see_how_it_works" data-analytics-placement="hero" href="#experience">Try the example <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="home-hero__availability">Free &amp; open source · Apple Silicon / macOS 26+ · <a href="https://github.com/jenksed/yourmove-go/releases/tag/v0.2.0" data-analytics-cta="download_alpha" data-analytics-placement="hero" target="_blank" rel="noopener noreferrer">v0.2.0 technical alpha ↗</a> · Not Apple-notarized. <a href="/docs/releases/">Release notes ↗</a></p>
       </div>
-      <p class="home-hero__availability">Free &amp; open source · Mac technical alpha <a href="https://github.com/jenksed/yourmove-go/releases/tag/v0.2.0" data-analytics-cta="download_alpha" data-analytics-placement="hero" target="_blank" rel="noopener noreferrer">v0.2.0 ↗</a> · Apple Silicon / macOS 26+ · Not Apple-notarized. <a href="/docs/releases/">What changed in v0.2.0 ↗</a></p>
     </div>
     <figure class="home-hero__visual">
-      <picture>
-        <source srcset="/assets/product/yourmove-opportunities.webp" type="image/webp">
-        <img src="/assets/product/yourmove-opportunities.png" width="1280" height="800" alt="The YourMove Opportunities screen: saved job postings with résumé selection state and a suggested next opportunity." fetchpriority="high">
-      </picture>
-      <figcaption class="home-hero__caption">Fig. 01 — Actual YourMove interface · Synthetic example data.</figcaption>
+      <div class="home-hero__image">
+        <picture>
+          <source srcset="/assets/product/yourmove-opportunities.webp" type="image/webp">
+          <img src="/assets/product/yourmove-opportunities.png" width="1280" height="800" alt="The YourMove Opportunities screen: saved job postings with résumé selection state and a suggested next opportunity." fetchpriority="high">
+        </picture>
+      </div>
+      <figcaption class="home-hero__caption">Actual YourMove interface · Example data</figcaption>
     </figure>
+    <div class="home-hero__foot">
+      <p class="home-hero__authority">Your experience. Your application. Your decision.</p>
+      <a href="#experience" data-analytics-cta="see_how_it_works" data-analytics-placement="hero_scroll">See what carries forward <span aria-hidden="true">↓</span></a>
+    </div>
   </div>
-  <p class="home-hero__scroll"><a href="#experience" data-analytics-cta="see_how_it_works" data-analytics-placement="hero_scroll">What starting over costs <span aria-hidden="true">↓</span></a></p>
 </section>
 
 <section class="home-experience" data-analytics-section="experience" id="experience" aria-labelledby="experience-title">
   <div class="shell">
     <div class="home-experience__intro">
-      <h2 id="experience-title">New employer.<br>Same questions.</h2>
-      <p>Your name hasn’t changed since the last form.<br class="desktop-break"> Your experience hasn’t vanished, either.</p>
+      <h2 id="experience-title">New employer.<br>Same you.</h2>
+      <p>Try carrying your previous work into a new application. See what’s ready and what still needs you.</p>
     </div>
     <div class="application-demo" id="how-it-works" data-compare data-mode="blank" aria-label="Illustrative application comparison">
       <div class="application-demo__toolbar">
-        <p>Try a different starting point.</p>
+        <p>Compare your starting points.</p>
         <div class="application-demo__switch" role="group" aria-label="Compare application starting points">
           <button type="button" data-compare-state="blank" aria-pressed="true" aria-controls="application-preview">From scratch</button>
           <button type="button" data-compare-state="saved" aria-pressed="false" aria-controls="application-preview">With YourMove</button>
@@ -106,25 +107,31 @@
 <section class="home-records" data-analytics-section="career_records" id="what-you-keep" aria-labelledby="records-title">
   <div class="shell home-records__layout">
     <div class="home-records__intro">
-      <h2 id="records-title">Keep more than<br>the résumé.</h2>
-      <p>A résumé is the short version. The useful answer, the job you saved, the details behind a bullet point: keep that work within reach for the next application.</p>
+      <h2 id="records-title">You’re more than<br>your résumé.</h2>
+      <p>The bullet point is only the short version. Keep the story behind it — what happened, what you did, and what actually changed.</p>
+      <blockquote class="home-records__quote">“Investigated production service issues using logs and query plans.”</blockquote>
+      <p class="home-records__aside">Fictional résumé bullet. Your own account of your work, not independent verification.</p>
       <a class="home-text-link" href="/evidence/">Explore Career Evidence <span aria-hidden="true">↗</span></a>
-      <p class="home-records__aside">Your own record of what you’ve done.<br>Not an independent verification of your claims.</p>
     </div>
+    <figure class="home-records__capture">
+      <div class="home-records__image">
+        <img src="/assets/product-wave-5/career-evidence.png" width="780" height="1165" loading="lazy" alt="Career Evidence editor showing the context, actions taken, and recorded outcome of a fictional service troubleshooting experience.">
+      </div>
+      <figcaption>Detail of an earlier browser-interface capture · Fictional experience. <a href="/assets/product-wave-5/career-evidence.png">View full capture ↗</a></figcaption>
+    </figure>
     <dl class="home-records__list">
-      <div><dt>Résumé versions</dt><dd>Keep the versions you’ve prepared. Choose the one that fits this job.</dd></div>
-      <div><dt>Opportunities</dt><dd>Return to saved jobs and the application history you record.</dd></div>
-      <div><dt>Useful answers</dt><dd>Start with your previous writing. Adapt it to the question in front of you.</dd></div>
-      <div><dt>Work history &amp; context</dt><dd>Hold onto the experience and details that don’t fit on one page.</dd></div>
+      <div><dt>Find your place.</dt><dd>Return to saved opportunities and the history you record.</dd></div>
+      <div><dt>Choose your résumé.</dt><dd>Bring the document that fits this particular job.</dd></div>
+      <div><dt>Keep what you’ve written.</dt><dd>Start from useful answers and adapt them when the question changes.</dd></div>
     </dl>
   </div>
 </section>
 
 <section class="home-control" data-analytics-section="control" id="your-control" aria-labelledby="control-title">
   <div class="shell">
-    <h2 id="control-title">Prepared by YourMove.<br><span>Decided by you.</span></h2>
+    <h2 id="control-title">Let the tool do the repetition.<br><span>Keep the decisions.</span></h2>
     <div class="home-control__detail">
-      <p>You choose what to reuse, correct what needs changing, and finish anything unsupported. The final review and submission happen on the employer’s site, under your control. YourMove does not automatically submit applications.</p>
+      <p>Choose what to reuse, make it your own, and finish anything unsupported. You review and submit on the employer’s site. YourMove never submits applications for you.</p>
       <a class="home-text-link" href="/docs/first-application/">Walk through a first application <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -132,18 +139,19 @@
 
 <section class="home-next" data-analytics-section="final_cta" aria-labelledby="next-title">
   <div class="shell">
-    <div class="home-next__invitation">
-      <h2 id="next-title">Make the next<br>application easier.</h2>
-      <div class="home-next__action">
-        <a class="home-button" data-analytics-cta="get_started" data-analytics-placement="final_section" href="/get-started/">Get v0.2.0 for Mac</a>
-        <p>Source available now.<br><a href="https://github.com/jenksed/yourmove-go/releases/tag/v0.2.0" data-analytics-cta="download_alpha" data-analytics-placement="final_section" target="_blank" rel="noopener noreferrer">Mac technical alpha v0.2.0 released November 13 ↗</a> (unnotarized). <a href="/docs/releases/">Read release notes ↗</a></p>
-        <a class="home-text-link" href="https://github.com/jenksed/yourmove-go" target="_blank" rel="noopener noreferrer" data-analytics-placement="home_source">Explore the source on GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </div>
     <aside class="home-founder" data-analytics-section="founder_support" aria-labelledby="founder-title">
       <div><h3 id="founder-title">From one job seeker <br>to another.</h3><p>Joshua Jenks · Independent developer</p></div>
       <div><p>I started YourMove while looking for work myself. After enough applications asked me to repeat experience I’d already documented, I wanted a better way to keep that work useful. It’s free, open source, and still being built.</p><a class="home-text-link" href="/support/" data-analytics-cta="support_page" data-analytics-placement="home_founder_support">Read the story &amp; support the work <span aria-hidden="true">↗</span></a><small>Supporting development is always optional.</small></div>
     </aside>
+    <div class="home-next__invitation">
+      <h2 id="next-title">Make your next<br>move count.</h2>
+      <div class="home-next__action">
+        <a class="home-button" data-analytics-cta="get_started" data-analytics-placement="final_section" href="/get-started/">Download for Mac</a>
+        <p>Source available now.<br><a href="https://github.com/jenksed/yourmove-go/releases/tag/v0.2.0" data-analytics-cta="download_alpha" data-analytics-placement="final_section" target="_blank" rel="noopener noreferrer">Mac technical alpha v0.2.0 released November 13 ↗</a> (unnotarized). <a href="/docs/releases/">Read release notes ↗</a></p>
+        <a class="home-text-link" href="https://github.com/jenksed/yourmove-go" target="_blank" rel="noopener noreferrer" data-analytics-placement="home_source">Explore the source on GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
   </div>
 </section>
 </main><footer class="footer"><div class="shell">

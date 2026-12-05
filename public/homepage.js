@@ -58,6 +58,7 @@
   // The ordinary section link remains useful without JavaScript.
   document.querySelector('.home-hero a[href="#experience"]').addEventListener('click', event => {
     event.preventDefault();
+    if (location.hash !== '#experience') history.pushState(null, '', '#experience');
     demo.querySelector('.application-demo__toolbar').scrollIntoView({block: 'start'});
     choices[0].focus({preventScroll: true});
   });
