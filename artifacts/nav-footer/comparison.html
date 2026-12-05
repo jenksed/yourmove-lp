@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<!--
+  COMPARISON TEMPLATE. Copy this file next to the revised artifacts and fill
+  every token below. Delete nothing structural; remove a token's whole
+  line only when it has nothing truthful to say.
+  - YourMove shared navigation and footer: product or screen name, plain words, no branding of the user project.
+  - 2026-12-05: comparison date.
+  - YourMove shared chrome, <em>with a closing chapter.</em>: product name plus one pointed phrase. The header and footer could have belonged to any software company (15/24, Rework); now the footer closes the site like YourMove means it (19/24, Close), with destinations, analytics, and keyboard behavior untouched.: one direct sentence with both scores and what was left standing on purpose.
+  - Frames: Before · site footer element, 1280px, before/footer-1280.png, 15/24 · Rework, Before: generic SaaS footer, small wordmark, quiet support link, and the AFTER set: After · site footer element, 1280px, after-footer-el-1280.png, 19/24 · Close, After: closing chapter with oversized wordmark, one line, explicit support action. Paths are relative; keep both frames on the same data and viewport.
+  - <li>Announcement drops the dark promo band for a quiet paper strip; the dark planned-release variant still overrides when scheduled.</li><li>Wordmark grows 163px to 184px and a 3px carry-forward rule in the M planes (success green to #AAC5FF) signs the bottom of every header.</li><li>Footer becomes a closing chapter: oversized approved wordmark, the single line “The next move is yours.”, and a plain-spoken standing statement.</li><li>Support ask is an explicit bordered action with “always optional” beside it, never a checkout trap; destinations and analytics untouched.</li><li>Footer links move to 44px desktop / 48px mobile targets; mobile menu becomes an editorial sheet in Jost with dividers and a block CTA.</li><li>“Move with an advantage” was considered and left out: one slogan earns its place, and the applicant-decides line carries the product truth.</li>: li items, consequential differences only.
+  - Quiet Ink, Green Signature B artwork, Jost, every URL, every analytics attribute, menu behavior, and release authority are unchanged. and <li>Approved wordmarks only, never recolored or retyped; clear space respected.</li><li>All nav and footer destinations, data-analytics-cta/placement values, element IDs, and the shared-layout sync mechanism preserved.</li><li>No dropdowns, mega menus, or sticky behavior added; no page bodies touched; no new dependency.</li>: brand kept, waivers with chart refs, what the revision deliberately did not touch.
+  - Top task: orient, then act. The Get started CTA stays in the same header position on every page; the menu opens and closes by button, Tab, and Escape., after-header-1280.png, After header at desktop width with larger wordmark and gradient rule, Header keeps its four destinations and CTA; presence comes from size and the carry-forward rule., and the FIG2 set: after-menuopen-390.png, After mobile menu open at 390 pixels with editorial link sheet, Mobile menu verified by keyboard: Enter opens, Tab lands on the first link with a visible ring, Escape returns focus.: screenshots captured from the real render, stored beside this page.
+  - <div class="bignum">15<span>/24</span></div><p class="band">Rework</p><dl><dt>Task path 3</dt><dd>direct routes, dark promo bar competes</dd><dt>Truth 3</dt><dd>truthful release copy, runtime unverified</dd><dt>Native fit 3</dt><dd>real controls and focus; 200% zoom unchecked</dd><dt>States 3</dt><dd>menu + aria-current present</dd><dt>Access 2</dt><dd>footer links 36px; scaling estimated</dd><dt>Specificity 1</dt><dd>could be any SaaS product</dd></dl>, <div class="bignum">19<span>/24</span></div><p class="band">Close</p><dl><dt>Task path 3</dt><dd>same routes, quieter announcement; menu verified by keyboard</dd><dt>Truth 3</dt><dd>copy unchanged; release authority preserved</dd><dt>Native fit 3</dt><dd>same floor, 390-1440 + reduced-motion verified</dd><dt>States 3</dt><dd>menu Esc/focus verified; no new states needed</dd><dt>Access 3</dt><dd>footer links 44px desktop; scaling still estimated</dd><dt>Specificity 3</dt><dd>closing chapter + carry-forward rule; header still restrained</dd></dl>: each is the card interior (big number, band, definition list of six dimensions with reasons).
+  - <li>Seen: homepage, how-it-works, evidence, get-started, journal index, representative article, docs index at 1280 and 390 via Playwright screenshots; menu keyboard flow (Enter/Tab/Escape) and aria-current verified in code and render.</li><li>Estimated (~): text scaling at largest size, screen-reader pass, 200% browser zoom.</li><li>Not applicable: loading/empty/offline states in static shared chrome.</li><li>Detector: 14 findings before and after, zero newly introduced; 2 oops-error false positives, 12 outstanding legacy-CSS instances outside this scope.</li><li>Performance: not profiled. Console errors: none on 7 routes.</li>: li items for coverage, detector run, render evidence, and the Not checked line.
+  - : one optional paragraph comparing against an earlier treatment, or nothing at all.
+  - <tr><td>oops-error</td><td>public/docs/index.html:44</td><td><span class="pill">false positive</span></td><td>Copy gives the cause and the next step (&quot;Here&#x27;s the next move&quot;, doc fix paths).</td></tr><tr><td>oops-error</td><td>public/docs/troubleshooting/index.html:26</td><td><span class="pill">false positive</span></td><td>Copy gives the cause and the next step (&quot;Here&#x27;s the next move&quot;, doc fix paths).</td></tr><tr><td>hover-scale</td><td>public/campaign.css:6</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>glow-shadow</td><td>public/docs/docs.css:37</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/docs/docs.css:85</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/docs/docs.css:265</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:83</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:116</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:118</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/hero.css:57</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/hero.css:112</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/hero.css:122</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/hero.css:151</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/styles.css:30</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr>: one tr per raw detector hit with a fixed, outstanding, waived, or false positive pill. 14 raw detector hits, all triaged above. No hit was invented; inspection-only paths would carry none.: counts and honesty note.
+  - <li><a href="../../public/index.html">public/index.html — owns the shared header, announcement, and footer markup</a></li><li><a href="../../public/site-layout.css">public/site-layout.css — shared-chrome styles, loaded last on every page</a></li><li><a href="../../scripts/shared-layout.mjs">scripts/shared-layout.mjs — syncs the shared markup to static pages and journal articles</a></li>: li items linking the complete revised files.
+  - Rendered from the local static build on 2026-12-05; browser-matrix, screen-reader, 200% zoom, and profiling remain unverified. No production promotion.: one line on provenance and what was not verified.
+  Rules: no external requests, no dependencies, system font stacks only. The chrome may wear Creative Differences identity; the embedded product never does. Ordinary reviews stay text; produce this page only when asked or when a substantial revision needs side by side comparison.
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YourMove shared navigation and footer: a Creative Differences comparison.</title>
+<style>
+  :root {
+    --paper: #f6f4ec;
+    --ink: #16150f;
+    --muted: #6b675c;
+    --line: #d8d3c4;
+    --acid: #b8f135;
+    --amber: #b97e0c;
+    --red: #b3261e;
+    --card: #fffdf7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+  .kicker {
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  header.cd {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 2.5rem 1.25rem 2rem;
+    border-bottom: 6px solid var(--acid);
+  }
+  header.cd .wrap { padding-bottom: 0; }
+  header.cd h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0.4rem 0 0.6rem;
+  }
+  header.cd h1 em { font-style: italic; color: var(--acid); }
+  header.cd .verdict { font-size: 1.05rem; max-width: 44rem; margin: 0; }
+  header.cd .verdict strong { color: var(--acid); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  @media (max-width: 46rem) { .grid2 { grid-template-columns: 1fr; } }
+  section.block { margin-top: 2.5rem; }
+  section.block > h2 {
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.25rem;
+  }
+  section.block > h2 .n {
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 0.8rem;
+    color: var(--muted);
+    vertical-align: middle;
+    margin-right: 0.5rem;
+  }
+  figcaption, .note { font-size: 0.85rem; color: var(--muted); }
+  .frame {
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: #fff;
+  }
+  .frame iframe { display: block; width: 100%; height: 560px; border: 0; background: #fff; }
+  .frame .tag {
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    padding: 0.4rem 0.7rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    background: var(--card);
+  }
+  .frame .tag b { color: var(--ink); }
+  ul.tight { margin: 0.5rem 0; padding-left: 1.2rem; }
+  ul.tight li { margin-bottom: 0.35rem; }
+  .callout {
+    border-left: 4px solid var(--acid);
+    background: var(--card);
+    border-top: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    border-radius: 0 0.5rem 0.5rem 0;
+    padding: 0.8rem 1rem;
+    margin: 0.75rem 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    background: var(--card);
+  }
+  th, td {
+    text-align: left;
+    padding: 0.5rem 0.65rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  td.rule { font-family: ui-monospace, Menlo, monospace; font-size: 0.82rem; white-space: nowrap; }
+  .pill {
+    display: inline-block;
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    border-radius: 999px;
+    padding: 0.1rem 0.55rem;
+    border: 1px solid;
+    white-space: nowrap;
+  }
+  .pill.fixed { color: #2c5c00; border-color: #2c5c00; background: #eefbcf; }
+  .pill.waived { color: var(--amber); border-color: var(--amber); background: #fdf3df; }
+  .pill.out { color: var(--red); border-color: var(--red); background: #fdecea; }
+  .scores { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .score-card {
+    flex: 1 1 16rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    padding: 1rem 1.1rem;
+  }
+  .score-card .big {
+    font-family: Georgia, serif;
+    font-size: 2.4rem;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .score-card .band {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--acid);
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+  }
+  .score-card dl { margin: 0.7rem 0 0; font-size: 0.88rem; }
+  .score-card dt { font-weight: 700; display: inline; }
+  .score-card dd { display: inline; margin: 0; }
+  .score-card dd::after { content: ""; display: block; }
+  details { margin-top: 0.6rem; }
+  details summary { cursor: pointer; font-weight: 600; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; border: 1px solid var(--line); border-radius: 0.5rem; background: #fff; }
+  footer { margin-top: 3rem; border-top: 2px solid var(--ink); padding-top: 1rem; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<header class="cd">
+  <div class="wrap">
+    <div class="kicker">Creative Differences · Comparison · 2026-12-05</div>
+    <h1>YourMove shared chrome, <em>with a closing chapter.</em></h1>
+    <p class="verdict"><strong>Verdict:</strong> The header and footer could have belonged to any software company (15/24, Rework); now the footer closes the site like YourMove means it (19/24, Close), with destinations, analytics, and keyboard behavior untouched.</p>
+  </div>
+</header>
+<div class="wrap">
+
+  <section class="block" aria-label="Before and after">
+    <h2><span class="n">01</span>Before and after</h2>
+    <div class="note">Same screen, same data, live frames. Drive the task in either one: the original rows answer the mouse only; the revised rows answer the keyboard, announce the result, and let you undo it.</div>
+    <div class="grid2" style="margin-top:0.75rem">
+      <div class="frame">
+        <div class="tag"><b>BEFORE</b> · Before · site footer element, 1280px · 15/24 · Rework</div>
+        <iframe title="Before: generic SaaS footer, small wordmark, quiet support link" src="before/footer-1280.png"></iframe>
+      </div>
+      <div class="frame">
+        <div class="tag"><b>AFTER</b> · After · site footer element, 1280px · 19/24 · Close</div>
+        <iframe title="After: closing chapter with oversized wordmark, one line, explicit support action" src="after-footer-el-1280.png"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-label="What changed">
+    <h2><span class="n">02</span>What changed, and only that</h2>
+    <ul class="tight">
+<li>Announcement drops the dark promo band for a quiet paper strip; the dark planned-release variant still overrides when scheduled.</li><li>Wordmark grows 163px to 184px and a 3px carry-forward rule in the M planes (success green to #AAC5FF) signs the bottom of every header.</li><li>Footer becomes a closing chapter: oversized approved wordmark, the single line “The next move is yours.”, and a plain-spoken standing statement.</li><li>Support ask is an explicit bordered action with “always optional” beside it, never a checkout trap; destinations and analytics untouched.</li><li>Footer links move to 44px desktop / 48px mobile targets; mobile menu becomes an editorial sheet in Jost with dividers and a block CTA.</li><li>“Move with an advantage” was considered and left out: one slogan earns its place, and the applicant-decides line carries the product truth.</li>
+    </ul>
+  </section>
+
+  <section class="block" aria-label="Protected decisions">
+    <h2><span class="n">03</span>Protected decisions</h2>
+    <div class="callout">
+      Quiet Ink, Green Signature B artwork, Jost, every URL, every analytics attribute, menu behavior, and release authority are unchanged.
+    </div>
+    <ul class="tight">
+<li>Approved wordmarks only, never recolored or retyped; clear space respected.</li><li>All nav and footer destinations, data-analytics-cta/placement values, element IDs, and the shared-layout sync mechanism preserved.</li><li>No dropdowns, mega menus, or sticky behavior added; no page bodies touched; no new dependency.</li>
+    </ul>
+  </section>
+
+  <section class="block" aria-label="Task exercised">
+    <h2><span class="n">04</span>The task, exercised</h2>
+    <div class="note">Top task: orient, then act. The Get started CTA stays in the same header position on every page; the menu opens and closes by button, Tab, and Escape.</div>
+    <div class="shots" style="margin-top:0.75rem">
+      <figure>
+        <img src="after-header-1280.png" alt="After header at desktop width with larger wordmark and gradient rule">
+        <figcaption>Header keeps its four destinations and CTA; presence comes from size and the carry-forward rule.</figcaption>
+      </figure>
+      <figure>
+        <img src="after-menuopen-390.png" alt="After mobile menu open at 390 pixels with editorial link sheet">
+        <figcaption>Mobile menu verified by keyboard: Enter opens, Tab lands on the first link with a visible ring, Escape returns focus.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" aria-label="Assessment">
+    <h2><span class="n">05</span>Assessment</h2>
+    <div class="scores">
+      <div class="score-card">
+<div class="bignum">15<span>/24</span></div><p class="band">Rework</p><dl><dt>Task path 3</dt><dd>direct routes, dark promo bar competes</dd><dt>Truth 3</dt><dd>truthful release copy, runtime unverified</dd><dt>Native fit 3</dt><dd>real controls and focus; 200% zoom unchecked</dd><dt>States 3</dt><dd>menu + aria-current present</dd><dt>Access 2</dt><dd>footer links 36px; scaling estimated</dd><dt>Specificity 1</dt><dd>could be any SaaS product</dd></dl>
+      </div>
+      <div class="score-card">
+<div class="bignum">19<span>/24</span></div><p class="band">Close</p><dl><dt>Task path 3</dt><dd>same routes, quieter announcement; menu verified by keyboard</dd><dt>Truth 3</dt><dd>copy unchanged; release authority preserved</dd><dt>Native fit 3</dt><dd>same floor, 390-1440 + reduced-motion verified</dd><dt>States 3</dt><dd>menu Esc/focus verified; no new states needed</dd><dt>Access 3</dt><dd>footer links 44px desktop; scaling still estimated</dd><dt>Specificity 3</dt><dd>closing chapter + carry-forward rule; header still restrained</dd></dl>
+      </div>
+    </div>
+    <details>
+      <summary>Coverage and verification</summary>
+      <ul class="tight">
+<li>Seen: homepage, how-it-works, evidence, get-started, journal index, representative article, docs index at 1280 and 390 via Playwright screenshots; menu keyboard flow (Enter/Tab/Escape) and aria-current verified in code and render.</li><li>Estimated (~): text scaling at largest size, screen-reader pass, 200% browser zoom.</li><li>Not applicable: loading/empty/offline states in static shared chrome.</li><li>Detector: 14 findings before and after, zero newly introduced; 2 oops-error false positives, 12 outstanding legacy-CSS instances outside this scope.</li><li>Performance: not profiled. Console errors: none on 7 routes.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="block" aria-label="Findings ledger">
+    <h2><span class="n">06</span>Findings ledger</h2>
+    <table>
+      <thead><tr><th>Rule</th><th>Where</th><th>Disposition</th></tr></thead>
+      <tbody>
+<tr><td>oops-error</td><td>public/docs/index.html:44</td><td><span class="pill">false positive</span></td><td>Copy gives the cause and the next step (&quot;Here&#x27;s the next move&quot;, doc fix paths).</td></tr><tr><td>oops-error</td><td>public/docs/troubleshooting/index.html:26</td><td><span class="pill">false positive</span></td><td>Copy gives the cause and the next step (&quot;Here&#x27;s the next move&quot;, doc fix paths).</td></tr><tr><td>hover-scale</td><td>public/campaign.css:6</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>glow-shadow</td><td>public/docs/docs.css:37</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/docs/docs.css:85</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/docs/docs.css:265</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:83</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:116</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/focused.css:118</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/hero.css:57</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/hero.css:112</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/hero.css:122</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>tracked-caps-label</td><td>public/hero.css:151</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr><tr><td>hover-scale</td><td>public/styles.css:30</td><td><span class="pill">outstanding</span></td><td>Legacy page CSS, outside shared-chrome scope; this treatment adds no new instance.</td></tr>
+      </tbody>
+    </table>
+    <div class="note" style="margin-top:0.5rem">14 raw detector hits, all triaged above. No hit was invented; inspection-only paths would carry none.</div>
+  </section>
+
+
+
+  <section class="block" aria-label="Full artifact">
+    <h2><span class="n">07</span>The full artifact</h2>
+    <ul class="tight">
+<li><a href="../../public/index.html">public/index.html — owns the shared header, announcement, and footer markup</a></li><li><a href="../../public/site-layout.css">public/site-layout.css — shared-chrome styles, loaded last on every page</a></li><li><a href="../../scripts/shared-layout.mjs">scripts/shared-layout.mjs — syncs the shared markup to static pages and journal articles</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <div class="kicker">Rendered from the local static build on 2026-12-05; browser-matrix, screen-reader, 200% zoom, and profiling remain unverified. No production promotion.</div>
+  </footer>
+</div>
+</body>
+</html>

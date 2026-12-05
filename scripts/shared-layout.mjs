@@ -27,8 +27,9 @@ export function syncStaticLayout({check = false} = {}) {
       }
       if (!updated.includes('href="/site-layout.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/site-layout.css"></head>');
       if (!updated.includes('src="/release-banner.js"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/release-banner.css"><script defer src="/release-config.js"></script><script defer src="/release-banner.js"></script></head>');
-      // Keep the shared stylesheet last, including on documentation pages.
-      updated = updated.replace('<link rel="stylesheet" href="/site-layout.css">', '').replace('</head>', '<link rel="stylesheet" href="/site-layout.css"></head>');
+      if (!updated.includes('href="/super-polish.css"')) updated = updated.replace('</head>', '<link rel="stylesheet" href="/super-polish.css"><script defer src="/super-polish.js"></script></head>');
+      // Keep the shared stylesheets last, including on documentation pages.
+      updated = updated.replace('<link rel="stylesheet" href="/site-layout.css">', '').replace('<link rel="stylesheet" href="/super-polish.css"><script defer src="/super-polish.js"></script>', '').replace('</head>', '<link rel="stylesheet" href="/site-layout.css"><link rel="stylesheet" href="/super-polish.css"><script defer src="/super-polish.js"></script></head>');
       if (check && updated !== original) throw new Error('Shared layout is stale: ' + file);
       if (!check && updated !== original) fs.writeFileSync(file, updated);
     }

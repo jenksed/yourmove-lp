@@ -1,0 +1,467 @@
+/* Super-polish layer — Superlist-grade finish on Quiet Ink + Green Signature B.
+   Loaded after site-layout.css on every page. No identity change, no nav change.
+   Principles: Experience First, Minimize Reader Load, Subtract Before You Add. */
+
+:root {
+  --sp-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --sp-fast: 160ms;
+  --sp-med: 260ms;
+  --sp-radius-lg: 22px;
+  --sp-radius-md: 16px;
+  --sp-radius-sm: 12px;
+  --sp-pill: 999px;
+  --sp-shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.07);
+  --sp-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px -12px rgba(16, 24, 40, 0.22);
+  --sp-shadow-md: 0 1px 2px rgba(16, 24, 40, 0.06), 0 20px 48px -16px rgba(16, 24, 40, 0.28);
+  --sp-shadow-dark: 0 1px 2px rgba(0, 0, 0, 0.3), 0 24px 64px -20px rgba(0, 0, 0, 0.55);
+}
+
+/* 1 — Type unification: Jost everywhere per brand guide. Tabular numerals, no extra mono. */
+body, button, input, select, textarea, a {
+  font-family: "Jost", "Avenir Next", "Century Gothic", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+h1, h2, h3, h4 {
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+p, li, dd, blockquote {
+  text-wrap: pretty;
+}
+
+/* 2 — Global rhythm and reading comfort. */
+body {
+  text-rendering: optimizeLegibility;
+}
+main > section, main > div > section {
+  scroll-margin-top: 88px;
+}
+::selection {
+  background: var(--color-action-soft);
+  color: var(--color-text);
+}
+
+/* 3 — Chapter labels: stop shouting. Sentence case, quiet, no tracking. */
+.chapter-label, .section-topline .micro-label, .micro-label {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--color-muted);
+}
+.home-hero .chapter-label { color: var(--color-dark-muted); }
+
+/* 4 — Header: quiet refinement that defers to the shared treatment.
+   The Creative Differences navigation treatment owns header positioning,
+   the CTA shape, and footer rhythm; this layer adds nothing there. */
+.header .site-logo img {
+  image-rendering: auto;
+}
+.header .site-nav > a {
+  font-weight: 500;
+  border-radius: 8px;
+}
+.header .site-nav > a:not(.nav-cta):hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Announcement: quieter, single line, readable. */
+.announcement {
+  font-size: 13px;
+}
+.announcement .shell {
+  min-height: 38px;
+}
+
+/* 5 — Buttons: one voice. Pill primary, quiet secondary. */
+.home-button, .discovery-button, .gs-light-button, .gs-dark-button,
+.gs-green-button, .ym2-download-button, .btn-green, .btn-blue, .btn-dark {
+  border-radius: var(--sp-pill) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  min-height: 52px;
+  padding: 14px 28px !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: var(--sp-shadow-xs);
+  transition: transform var(--sp-fast) var(--sp-ease), background-color var(--sp-fast) var(--sp-ease), box-shadow var(--sp-fast) var(--sp-ease) !important;
+  text-decoration: none !important;
+  border: 0 !important;
+}
+.home-button:hover, .discovery-button:hover {
+  box-shadow: var(--sp-shadow-sm);
+}
+.home-button:active, .discovery-button:active {
+  transform: translateY(0);
+}
+.home-text-link, .text-action, .under-link, .ym2-plain-link {
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1.5px;
+  font-weight: 500;
+  transition: text-decoration-thickness var(--sp-fast) var(--sp-ease), color var(--sp-fast) var(--sp-ease);
+}
+.home-text-link:hover, .text-action:hover {
+  text-decoration-thickness: 2.5px;
+}
+
+/* 6 — Homepage hero: monumental, calm, Superlist-clear. */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(1100px 480px at 12% -8%, rgba(52, 89, 165, 0.32), transparent 62%),
+    radial-gradient(900px 420px at 88% 4%, rgba(44, 105, 77, 0.28), transparent 60%),
+    linear-gradient(var(--color-dark), var(--color-dark));
+}
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.5;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 26px 26px;
+  mask-image: radial-gradient(900px 420px at 50% 0%, black, transparent 78%);
+  pointer-events: none;
+}
+.home-hero__layout {
+  padding-top: clamp(56px, 7vw, 104px);
+}
+.home-hero h1 {
+  font-weight: 650;
+  font-size: clamp(60px, 8vw, 128px);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
+}
+.home-hero__pitch > p:first-child {
+  font-size: clamp(18px, 1.6vw, 22px);
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--color-dark-text) 92%, transparent);
+  max-width: 34rem;
+}
+.home-hero__availability {
+  color: var(--color-dark-muted);
+  font-size: 14px;
+}
+.home-hero__availability a {
+  color: var(--color-dark-action);
+}
+.home-hero__image {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--sp-radius-lg);
+  box-shadow: var(--sp-shadow-dark);
+  padding: clamp(12px, 2vw, 28px) clamp(12px, 3vw, 44px) 0;
+}
+.home-hero__visual img {
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+.home-hero__foot {
+  border-top-color: rgba(255, 255, 255, 0.14);
+  padding-top: 20px;
+  margin-top: clamp(24px, 3vw, 40px);
+}
+.home-hero__authority {
+  font-weight: 500;
+  font-size: 15px;
+  color: color-mix(in srgb, var(--color-dark-text) 88%, transparent);
+}
+
+/* Entrance choreography: one moment, then quiet. */
+@keyframes sp-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+.home-hero__content > *, .home-hero__visual, .home-hero__foot {
+  animation: sp-rise 700ms var(--sp-ease) both;
+}
+.home-hero__content > :nth-child(2) { animation-delay: 90ms; }
+.home-hero__visual { animation-delay: 160ms; }
+.home-hero__foot { animation-delay: 240ms; }
+
+/* Scroll reveal for the rest: transform + opacity only, single pass. */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 600ms var(--sp-ease), transform 600ms var(--sp-ease);
+}
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* 7 — Interactive demo: Superlist-product feel. */
+.application-demo {
+  border-radius: var(--sp-radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--sp-shadow-sm);
+  overflow: hidden;
+}
+.application-demo__toolbar {
+  gap: 16px;
+  padding: 18px 24px;
+}
+.application-demo__toolbar > p {
+  font-weight: 500;
+}
+.application-demo__switch {
+  border-radius: var(--sp-pill);
+  padding: 4px;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+}
+.application-demo__switch button {
+  border-radius: var(--sp-pill);
+  min-height: 46px;
+  font-weight: 600;
+  transition: background-color var(--sp-fast) var(--sp-ease), color var(--sp-fast) var(--sp-ease), box-shadow var(--sp-fast) var(--sp-ease);
+}
+.application-demo__switch button[aria-pressed="true"] {
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  box-shadow: var(--sp-shadow-xs);
+}
+.saved-work {
+  background: color-mix(in srgb, var(--color-bg) 70%, var(--color-surface));
+}
+.application-preview dd, .application-preview textarea {
+  border-radius: var(--sp-radius-sm);
+  transition: border-color var(--sp-fast) var(--sp-ease), background-color var(--sp-fast) var(--sp-ease);
+}
+.application-demo__body, .application-preview__details {
+  transition: opacity var(--sp-med) var(--sp-ease);
+}
+.application-demo.is-switching .application-preview__details,
+.application-demo.is-switching .saved-work__record {
+  opacity: 0.35;
+}
+.application-demo__outcome {
+  font-size: 15px;
+}
+[data-mode="saved"] .application-demo__outcome {
+  background: var(--color-success-soft);
+}
+.saved-work__continuity {
+  border-radius: 0 8px 8px 0;
+}
+
+/* 8 — Homepage sections: rhythm + restraint. */
+.home-experience, .home-records, .home-next {
+  padding-top: clamp(72px, 8vw, 120px);
+  padding-bottom: clamp(56px, 6vw, 88px);
+}
+.home-experience h2, .home-records h2, .home-next h2 {
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.0;
+}
+.home-experience__intro > p, .home-records__intro > p {
+  color: var(--color-muted);
+  font-size: 19px;
+  line-height: 1.6;
+}
+.home-records {
+  background: color-mix(in srgb, var(--color-action-soft) 55%, var(--color-bg));
+}
+.home-records__quote {
+  border-left: 3px solid var(--color-action);
+  border-radius: 0 12px 12px 0;
+  background: color-mix(in srgb, var(--color-surface) 75%, transparent);
+  padding: 18px 20px;
+}
+.home-records__image {
+  border-radius: var(--sp-radius-lg);
+  box-shadow: var(--sp-shadow-md);
+  border: 1px solid var(--color-border);
+}
+.home-records__image img {
+  border-radius: calc(var(--sp-radius-lg) - 1px);
+}
+.home-records__list {
+  border-top: 1px solid var(--color-border-strong);
+}
+.home-records dt {
+  font-size: 21px;
+  font-weight: 600;
+}
+.home-records dd {
+  font-size: 16px;
+  color: var(--color-muted);
+}
+.home-control {
+  border-radius: 28px;
+  margin-inline: max(12px, calc((100% - 1520px) / 2 + 12px));
+  padding: clamp(56px, 7vw, 96px) 0;
+  position: relative;
+  overflow: hidden;
+}
+.home-control::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(800px 340px at 85% 10%, rgba(170, 197, 255, 0.16), transparent 65%);
+  pointer-events: none;
+}
+.home-control h2 {
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.02;
+}
+.home-founder {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--sp-radius-lg);
+  box-shadow: var(--sp-shadow-xs);
+  padding: clamp(24px, 3vw, 40px);
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+.home-next__invitation {
+  border-top: 0;
+  padding-top: 0;
+}
+.home-experience__notes > p {
+  color: var(--color-muted);
+}
+
+/* 9 — Supporting pages: same voice, calmer surfaces. */
+.start-opening h1, .journey-opening h1, .evidence-opening h1,
+.manifesto-shell h1, .support-intro h1, .subhero h1 {
+  font-weight: 650 !important;
+  letter-spacing: -0.04em !important;
+  line-height: 1.0 !important;
+}
+.lead {
+  font-size: clamp(18px, 1.5vw, 21px);
+  line-height: 1.6;
+  max-width: 62ch;
+  color: var(--color-muted);
+}
+.start-opening .lead, .journey-opening .lead, .evidence-opening .lead {
+  color: color-mix(in srgb, var(--color-text) 82%, transparent);
+}
+
+/* Cards: soft neutral elevation, no hard offsets, no cages. */
+.start-commands, .ev-transform, .source-requirements, .doc-journey,
+.gs-console, .gs-mini-console, .road-object, .evidence-disclaimer {
+  border-radius: var(--sp-radius-md) !important;
+  box-shadow: var(--sp-shadow-sm) !important;
+}
+.ev-transform, .start-commands {
+  border: 1px solid var(--color-border) !important;
+}
+.object-photo img, .problem-photo img, .fish-media img {
+  border-radius: var(--sp-radius-md);
+}
+
+/* Kill hard offset shadows globally — depth, not color. */
+.ym-machine, .evidence-sheet, .reuse-demo, .flow-visual,
+.gs-console, .start-commands, .review-future {
+  box-shadow: var(--sp-shadow-sm) !important;
+}
+
+/* Accordions: Superlist-clean. */
+details {
+  border-radius: var(--sp-radius-sm);
+}
+.faq-list details, .start-questions details, .gs-details-list details {
+  border-bottom: 1px solid var(--color-border);
+  padding-inline: 4px;
+  transition: background-color var(--sp-fast) var(--sp-ease);
+}
+.faq-list details[open], .start-questions details[open] {
+  background: color-mix(in srgb, var(--color-surface) 70%, var(--color-bg));
+  border-radius: 0 0 var(--sp-radius-sm) var(--sp-radius-sm);
+}
+summary {
+  cursor: pointer;
+  border-radius: 8px;
+}
+summary:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+/* Install steps: real sequence, calm numerals. */
+.start-install__steps {
+  gap: 16px;
+}
+.start-install__steps li {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--sp-radius-md);
+  padding: 22px 24px;
+  box-shadow: var(--sp-shadow-xs);
+}
+
+/* Availability + console blocks. */
+.availability-section, .availability-grid {
+  border-radius: var(--sp-radius-lg);
+}
+.gs-console, .terminal, .browser-console {
+  border-radius: var(--sp-radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border-strong);
+}
+.gs-console pre, .terminal pre {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* 10 — Footer: the shared treatment owns footer rhythm and hierarchy.
+   This layer keeps only the support-callout rounding used on page bodies. */
+.footer .footer-main {
+  gap: 32px;
+}
+.footer-support-callout {
+  border-radius: var(--sp-radius-lg) !important;
+}
+
+/* 11 — Focus + touch + motion safety. */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+@media (hover: hover) {
+  a, button { -webkit-tap-highlight-color: transparent; }
+}
+
+/* 12 — Responsive tightening. */
+@media (max-width: 1100px) {
+  .home-control {
+    margin-inline: 12px;
+    border-radius: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .home-hero h1 {
+    font-size: clamp(52px, 13vw, 76px);
+    line-height: 0.96;
+  }
+  .home-button, .discovery-button {
+    width: 100%;
+    max-width: 420px;
+  }
+  .home-control {
+    border-radius: 20px;
+  }
+  .home-founder {
+    padding: 22px;
+  }
+  .application-demo {
+    border-radius: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .home-hero::after { display: none; }
+}
