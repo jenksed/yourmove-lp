@@ -81,3 +81,50 @@
  .start-install>a {grid-column:1}
  .release-next-steps {gap:13px}
 }
+
+/* Creative Differences: put the qualified download and the installation path first.
+   The generated availability section remains byte-identical. */
+.start-masthead {background:var(--color-dark);color:var(--color-dark-text)}
+body[data-page="start"] .start-opening {padding-block:clamp(32px,5vw,64px) 24px}
+.start-masthead .chapter-label {color:var(--color-dark-muted);margin-bottom:18px}
+.discovery .start-opening h1 {font-size:clamp(58px,8vw,116px);line-height:.95;letter-spacing:-.055em;font-weight:800}
+.start-opening .lead {font-size:clamp(18px,2vw,24px);max-width:48ch;margin-top:18px;color:var(--color-dark-muted)}
+.start-masthead .availability-section {padding-block:0 clamp(36px,6vw,80px)}
+.availability-grid {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,80px);align-items:start}
+.availability-grid>div {min-width:0}
+.availability-grid>div:first-child {border-top:1px solid var(--color-dark-border);padding-top:22px}
+.availability-grid>div:last-child {padding:clamp(20px,3vw,36px);background:var(--color-dark-surface);border:1px solid var(--color-dark-border);border-radius:8px}
+.discovery .availability-state {font-size:15px;color:var(--color-dark-action);font-weight:500;margin:0 0 14px}
+.discovery .availability-section h2 {font-weight:700;font-size:clamp(32px,3.8vw,56px);line-height:1.05;margin-bottom:14px}
+.discovery .availability-section .discovery-button {background:var(--color-dark-action);color:var(--color-dark);font-weight:700;border-radius:4px;min-height:56px;width:100%;margin-bottom:16px;text-decoration:none}
+.discovery .availability-section .discovery-button:hover {background:var(--color-dark-text);color:var(--color-dark);text-decoration:none}
+.availability-section .release-requirements,.availability-section .release-security {font-size:16px}
+.release-next-steps {gap:2px;padding-top:12px;border-top:1px solid var(--color-dark-border)}
+.release-next-steps .text-action {font-size:15px;line-height:1.4}
+.availability-section .release-source {margin:14px 0 0}
+.start-install {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);padding-block:clamp(48px,7vw,96px)}
+.discovery .start-install h2,.discovery .start-learn h2,.discovery .source-heading h2,.discovery .start-help h2 {font-size:clamp(36px,4.5vw,66px);font-weight:700;line-height:1.05}
+.start-install__intro .chapter-label {margin-bottom:14px}
+.start-install__steps {list-style:none;counter-reset:install-step;padding:0;min-width:0}
+.start-install__steps li {counter-increment:install-step;position:relative;padding:0 0 22px 54px;margin-bottom:20px;border-bottom:1px solid var(--color-border)}
+.start-install__steps li::before {content:counter(install-step,decimal-leading-zero);position:absolute;left:0;top:0;font-size:24px;font-weight:600;color:var(--color-action);line-height:1.2}
+.start-install__steps li>strong {font-size:21px;font-weight:600}
+.start-install__steps li p {margin-top:8px}
+.start-install>p {grid-column:1/-1;background:var(--color-action-soft);padding:20px 24px;border-left:3px solid var(--color-action);max-width:none;margin:0}
+.start-install>p code {overflow-wrap:anywhere}
+.start-install>a {grid-column:1/-1}
+.start-learn {border-top:1px solid var(--color-border);gap:clamp(24px,5vw,72px)}
+.source-chapter {background:var(--color-surface-muted)}
+.source-heading,.source-requirements,.start-help {gap:clamp(24px,5vw,72px)}
+.build-instructions summary,.start-questions summary {font-weight:600}
+.discovery .gs-console,.discovery .browser-console {border-radius:5px;overflow:hidden}
+@media(max-width:760px) {
+ .discovery .start-opening h1 {font-size:clamp(48px,12vw,80px)}
+ .availability-grid,.start-install {grid-template-columns:1fr;gap:20px}
+ .availability-grid>div:first-child {padding-top:16px}
+ .discovery .availability-section h2 {font-size:32px}
+ .availability-grid>div:last-child {padding:20px}
+ .start-install__steps li {padding-left:44px}
+ .start-install>p {padding:18px}
+ .start-install>a {grid-column:1}
+}
