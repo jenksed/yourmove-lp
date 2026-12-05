@@ -25,8 +25,12 @@ export function releaseState(config) {
   if (p.checksumUrl) {
     const checksum = new URL(p.checksumUrl);
     const prefix = '/jenksed/yourmove-go/releases/download/' + tag + '/';
+    const name = checksum.pathname.slice(checksum.pathname.lastIndexOf('/') + 1);
+    // The checksum file must belong to the same official GitHub release: either a
+    // per-asset .sha256 sidecar (v0.2.0 style) or the release's SHA256SUMS listing (v0.3.0 style).
+    const knownName = checksum.pathname.endsWith('.sha256') || /^SHA256SUMS.*\.txt$/i.test(name);
     if (checksum.origin !== release.origin || !checksum.pathname.startsWith(prefix) ||
-        !checksum.pathname.endsWith('.sha256') || checksum.search || checksum.hash ||
+        !knownName || checksum.search || checksum.hash ||
         checksum.username || checksum.password || /%2f/i.test(checksum.pathname)) {
       throw new Error('Checksum must belong to the same official GitHub release.');
     }
