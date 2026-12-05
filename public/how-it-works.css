@@ -61,3 +61,43 @@
  .discovery .product-figure figcaption {font-size:13px}
 }
 .journey-nav a {min-height:44px;display:flex;align-items:center}
+
+/* Creative Differences: four readable stages, with real captures as the proof. */
+.journey-masthead {background:var(--color-dark);color:var(--color-dark-text)}
+body[data-page="how"] .journey-opening {padding-block:clamp(36px,6vw,88px) 26px}
+.journey-masthead .chapter-label {color:var(--color-dark-muted);margin-bottom:24px}
+.journey-title {grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr);gap:clamp(24px,5vw,76px);padding-bottom:38px}
+.discovery .journey-title h1 {font-weight:800;font-size:clamp(58px,7.3vw,110px);line-height:.96;letter-spacing:-.055em}
+.journey-title h1 span {color:var(--color-dark-action)}
+.journey-title .lead {font-size:clamp(20px,2vw,26px);margin-bottom:12px}
+.journey-title>div>p:not(.lead) {color:var(--color-dark-muted);font-size:17px}
+.journey-masthead .text-action,.journey-masthead a:focus-visible {color:var(--color-dark-action);outline-color:var(--color-dark-action)}
+.journey-nav {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-color:var(--color-dark-border);padding:0}
+.journey-nav a {display:flex;gap:10px;align-items:center;padding:16px 12px 16px 0;color:var(--color-dark-text);line-height:1.35}
+.journey-nav a span {font-size:14px;color:var(--color-dark-action);font-weight:600}
+.journey-nav a:focus-visible {outline-color:var(--color-dark-action)}
+.discovery .journey-step {font-size:15px;font-weight:600;color:var(--color-action);margin:0 0 14px}
+.discovery .chapter-space {padding-block:clamp(52px,7vw,96px)}
+.discovery .save-copy h2,.discovery .materials-heading h2,.discovery .inspection-heading h2,.discovery .finish-heading h2 {font-size:clamp(40px,5vw,72px);font-weight:700;margin-bottom:20px}
+.save-chapter {grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);gap:clamp(24px,5vw,72px)}
+.save-chapter .product-figure,.materials-chapter .product-figure,.finish-chapter .product-figure {padding:clamp(12px,2.2vw,28px);border-radius:8px;background:var(--color-action-soft)}
+.discovery .product-figure img {border-radius:4px}
+.materials-chapter .journey-step {color:var(--color-dark-action)}
+.materials-chapter .product-figure {background:var(--color-dark-surface);border:1px solid var(--color-dark-border);max-width:none;margin:0}
+.materials-heading,.inspection-heading,.finish-heading {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.path-example {border-radius:8px;overflow:hidden}
+.path-controls button {border-radius:4px}
+.path-controls button[aria-pressed=true]:hover {color:var(--color-on-action);background:var(--color-action-hover)}
+.path-panel h3 {font-size:clamp(23px,2.7vw,34px);font-weight:600}
+.inspection-list>div {grid-template-columns:minmax(0,.8fr) minmax(0,2fr);gap:24px}
+.finish-chapter {background:var(--color-action-soft)}
+.finish-chapter .completion-figure {background:var(--color-surface);max-width:none}
+.discovery .chapter-next h2 {font-weight:700}
+@media(max-width:760px) {
+ .journey-title,.save-chapter,.materials-heading,.inspection-heading,.finish-heading {grid-template-columns:1fr;gap:24px}
+ .discovery .journey-title h1 {font-size:clamp(46px,10.5vw,76px)}
+ .journey-title h1 br {display:none}
+ .journey-nav {grid-template-columns:1fr 1fr}
+ .journey-nav a {font-size:14px;padding:12px 8px 12px 0}
+ .inspection-list>div {grid-template-columns:1fr;gap:8px}
+}
