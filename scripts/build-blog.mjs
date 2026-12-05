@@ -91,10 +91,10 @@ const pubDate = post => '<time datetime="' + esc(post.date) + '">' + esc(dateDis
 const lead = posts.find(post => post.featured) || posts[0];
 const byline = post => '<p class="ym-post-meta">Joshua Jenks <span aria-hidden="true">·</span> ' + pubDate(post) + '</p>';
 const postLink = post => '/blog/' + esc(post.slug) + '/';
-const story = post =>
-  '<article class="ym-story">' +
+const story = (post, {latest = false} = {}) =>
+  '<article class="ym-story' + (latest ? ' ym-story--latest' : '') + '">' +
   (post.image ? '<a class="ym-story-image" href="' + postLink(post) + '" tabindex="-1" aria-hidden="true"><img src="' + esc(post.image) + '" alt="" loading="lazy"></a>' : '') +
-  '<div class="ym-story-copy">' + byline(post) + '<h3><a href="' + postLink(post) + '">' + esc(post.title) + '</a></h3>' +
+  '<div class="ym-story-copy">' + (latest ? '<p class="ym-reading-note">Latest story</p>' : '') + byline(post) + '<h3><a href="' + postLink(post) + '">' + esc(post.title) + '</a></h3>' +
   '<p>' + esc(post.description) + '</p></div></article>';
 const index = pageHead({
   title:'The Journal — Building YourMove',
@@ -103,11 +103,12 @@ const index = pageHead({
   schema:{"@context":"https://schema.org","@type":"Blog",name:"The YourMove Journal",url:urlFor(''),
     description:"Stories about building YourMove, an open-source job application tool."}
 }) +
-  '<main id="main" class="ym-blog"><div class="ym-journal-shell">' +
-  '<header class="ym-journal-masthead"><h1>The Journal.</h1><div><p>Looking for work.<br> Building something useful along the way.</p>' +
-  '<p class="ym-journal-credit">Writing by Joshua Jenks <span aria-hidden="true">·</span> <a href="/feed.xml">RSS</a></p></div></header>' +
+  '<main id="main" class="ym-blog ym-blog--index">' +
+  '<div class="ym-journal-banner"><header class="ym-journal-masthead ym-journal-shell"><div><p class="ym-journal-kicker">YourMove / Journal</p><h1>The Journal.</h1></div><div><p>On finding work, the systems behind it, and building a better way forward.</p>' +
+  '<p class="ym-journal-credit">Writing by Joshua Jenks <span aria-hidden="true">·</span> <a href="/feed.xml">RSS</a></p></div></header></div>' +
+  '<div class="ym-journal-shell ym-journal-edition">' +
   (lead ? '<section id="stories" class="ym-lead-story" aria-labelledby="lead-story-title"><div>' +
-    '<p class="ym-reading-note">' + (lead.featured ? 'A place to begin' : 'Latest story') + '</p>' +
+    '<p class="ym-reading-note">' + (lead.featured ? 'Featured story' : 'Latest story') + '</p>' +
     '<h2 id="lead-story-title"><a href="' + postLink(lead) + '">' + esc(lead.title) + '</a></h2>' +
     '<p class="ym-lead-summary">' + esc(lead.description) + '</p>' + byline(lead) +
     '<a class="ym-read-link" href="' + postLink(lead) + '">Read the story</a></div>' +
@@ -115,7 +116,7 @@ const index = pageHead({
       lead.pullQuote ? '<blockquote><p>“' + esc(lead.pullQuote) + '”</p><cite>From “' + esc(lead.title) + '”</cite></blockquote>' : '') +
     '</section>' : '<p>No articles published yet.</p>') +
   (posts.length > 1 ? '<section class="ym-story-list" aria-labelledby="more-stories-title"><h2 id="more-stories-title">More from the Journal</h2>' +
-    posts.filter(post => post !== lead).map(story).join('') + '</section>' : '') +
+    '<div class="ym-story-grid">' + posts.filter(post => post !== lead).map(post => story(post, {latest:post === posts[0]})).join('') + '</div></section>' : '') +
   '<aside class="ym-journal-companion" aria-labelledby="companion-title"><h2 id="companion-title">A small, reasonable objection.</h2>' +
   '<div><p>Upload your résumé. Now re-type your résumé. The Manifesto takes issue with the routine.</p>' +
   '<a href="/manifesto/">The form has amnesia</a></div></aside></div>' + pageEnd;
@@ -140,10 +141,10 @@ for(const post of posts){
   const article=pageHead({
     title:post.seoTitle || post.title,description:post.description,canonical:url,ogType:'article',image:post.socialImage,published:post.date,schema
   }) +
-    '<main id="main" class="ym-blog"><article class="ym-article" aria-labelledby="article-title">' +
-    '<header class="ym-blog-article-head"><a class="ym-blog-back" href="/blog/">Back to the Journal</a>' +
+    '<main id="main" class="ym-blog ym-blog--article"><article class="ym-article" aria-labelledby="article-title">' +
+    '<header class="ym-blog-article-head"><div class="ym-article-overline"><a class="ym-blog-back" href="/blog/">← Back to the Journal</a></div>' +
     '<h1 id="article-title">' + esc(post.title) + '</h1><p class="ym-blog-deck">' + esc(post.description) + '</p>' +
-    '<div class="ym-article-meta"><span>By Joshua Jenks</span>' + pubDate(post) + '</div></header>' +
+    '<div class="ym-article-meta"><span>By Joshua Jenks</span><span aria-hidden="true" class="ym-article-meta-separator">/</span>' + pubDate(post) + '</div></header>' +
     cover + '<div class="ym-blog-article"><div class="ym-prose">' + md.render(post.body) + '</div>' +
     '<footer class="ym-article-end"><div class="ym-article-actions"><a href="/blog/">Back to the Journal</a>' +
     '<button type="button" hidden data-copy-article data-url="' + esc(url) + '">Copy article link</button></div>' +

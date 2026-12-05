@@ -23,6 +23,9 @@ try {
   build();const index=read('blog/index.html'),article=read('blog/escaped/index.html');
   assert.ok(index.indexOf('id="lead-story-title"><a href="/blog/first/"')>0);
   assert.match(index,/ym-story-list/);assert.match(index,/href="\/blog\/newer\/"/);
+  assert.match(index,/ym-story--latest[\s\S]*?href="\/blog\/newer\/"/);
+  assert.equal((index.match(/class="ym-story ym-story--latest"/g)||[]).length,1);
+  assert.match(index,/Featured story/);
   assert.doesNotMatch(index,/DRAFT_SENTINEL/);
   assert.ok(!fs.existsSync(path.join(root,'public/blog/draft')));
   assert.match(article,/&lt;script&gt;/);assert.match(article,/&lt;img src=x onerror=alert\(1\)&gt;/);
