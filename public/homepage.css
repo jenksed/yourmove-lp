@@ -15,6 +15,7 @@ body[data-page="home"] .home-hero__content {padding-top:0}
 .home-hero .home-text-link,.home-hero__availability a,.home-hero__foot a {color:var(--color-dark-action)}
 .home-hero :focus-visible {outline-color:var(--color-dark-action)}
 .home-hero__availability {font-size:14px;line-height:1.55;margin:13px 0 0;max-width:33rem;color:var(--color-dark-muted)}
+.home-hero__availability strong {color:var(--color-dark-text);font-weight:600}
 .home-hero__availability a,.home-hero__foot a {text-decoration:underline;text-underline-offset:4px}
 .home-hero__visual {margin:0;min-width:0}
 .home-hero__image {background:var(--color-dark-surface);padding:clamp(10px,2.2vw,32px) clamp(10px,3.5vw,56px) 0;border:1px solid var(--color-dark-border);border-radius:12px;overflow:hidden}
